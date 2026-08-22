@@ -233,16 +233,15 @@ A recommendation system using collaborative filtering techniques to generate pro
 * ☁️ Deployment Fundamentals
 
 ---
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Maheshk3010&show_icons=true&theme=tokyonight&hide_border=true" alt="Mahesh's GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=Maheshk3010" alt="Mahesh's GitHub Stats" />
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maheshk3010&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=Maheshk3010&layout=compact" alt="Top Languages" />
 
 </div>
 ---
