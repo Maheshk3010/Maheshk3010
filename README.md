@@ -4,11 +4,11 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://mahesh-kale-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/maheshkale3010/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Maheshk3010)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)](https://www.kaggle.com/maheshskale)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/930719/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mahesh-kale-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maheshkale3010/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheshk3010)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/maheshskale)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/930719/)
 
 <p>
   Turning data into insights, models, and practical solutions.
@@ -24,56 +24,54 @@ I am a **B.Sc. Computer Science graduate specializing in AI, Machine Learning & 
 
 I enjoy working with data to identify patterns, build practical solutions, and turn analysis into clear and useful insights.
 
-* 🎓 **B.Sc. Computer Science (AI, ML & VR)** – 2025 Graduate
-* 🐍 Building skills in **Python, SQL, Data Analytics, and Machine Learning**
-* 📈 Developing practical projects in **Data Analysis, Machine Learning, and Business Intelligence**
-* 💼 Open to opportunities in **Data Analytics, Data Science, and Python Development**
+- 🎓 **B.Sc. Computer Science (AI, ML & VR)** – 2025 Graduate
+- 🐍 Building skills in **Python, SQL, Data Analytics, and Machine Learning**
+- 📈 Developing practical projects in **Data Analysis, Machine Learning, and Business Intelligence**
+- 💼 Open to opportunities in **Data Analytics, Data Science, and Python Development**
 
 ---
 
 ## 💼 Experience
 
 ### Data Analyst Intern — Sysslan IT Solutions
-
 **May 2026 – Jun 2026 | Remote**
 
-* Analyzed and processed structured datasets using SQL, Python, Excel, and Power BI.
-* Performed data cleaning, validation, exploratory data analysis, and reporting.
-* Built and maintained interactive dashboards and reports to track KPIs and performance trends.
-* Used data visualization techniques to communicate insights and identify patterns in business data.
+- Analyzed and processed structured datasets using SQL, Python, Excel, and Power BI.
+- Performed data cleaning, validation, exploratory data analysis, and reporting.
+- Built and maintained interactive dashboards and reports to track KPIs and performance trends.
+- Used data visualization techniques to communicate insights and identify patterns in business data.
 
 ### Data Scientist Intern — ExcelR
-
 **Jul 2025 – Mar 2026 | Pune, Maharashtra**
 
-* Extracted, cleaned, and validated structured datasets using SQL, Python (Pandas, NumPy), and Excel.
-* Performed exploratory data analysis to identify trends, patterns, and business insights.
-* Applied data preprocessing and feature engineering techniques for machine learning workflows.
-* Built and evaluated machine learning models using Scikit-learn, including Logistic Regression and Random Forest.
-* Created data visualizations using Matplotlib and Seaborn.
-* Worked on end-to-end data analytics and machine learning projects, from preprocessing and analysis to model evaluation and insight generation.
+- Extracted, cleaned, and validated structured datasets using SQL, Python (Pandas, NumPy), and Excel.
+- Performed exploratory data analysis to identify trends, patterns, and business insights.
+- Applied data preprocessing and feature engineering techniques for machine learning workflows.
+- Built and evaluated machine learning models using Scikit-learn, including Logistic Regression and Random Forest.
+- Created data visualizations using Matplotlib and Seaborn.
+- Worked on end-to-end data analytics and machine learning projects, from preprocessing and analysis to model evaluation and insight generation.
 
 ---
 
 ## 📜 Certifications
 
-* 🗄️ **Oracle SQL Foundations** — 2026
-* 📊 **Microsoft Data Fundamentals** — 2026
-* 🧠 **ExcelR Data Science Program** — 2026
-* 🏢 **IBM Enterprise Data Science** — 2025
-* 🤖 **Infosys Machine Learning** — 2025
+- 🗄️ **Oracle SQL Foundations** — 2026
+- 📊 **Microsoft Data Fundamentals** — 2026
+- 🧠 **ExcelR Data Science Program** — 2026
+- 🏢 **IBM Enterprise Data Science** — 2025
+- 🤖 **Infosys Machine Learning** — 2025
 
 ---
 
 ## 💡 Areas of Interest
 
-* 📊 Data Analytics
-* 🧠 Data Science & Machine Learning
-* 🐍 Python Development
-* 🗄️ SQL & Database Analysis
-* 📈 Business Intelligence
-* 📊 Power BI & Reporting
-* 🤖 Predictive Analytics
+- 📊 Data Analytics
+- 🧠 Data Science & Machine Learning
+- 🐍 Python Development
+- 🗄️ SQL & Database Analysis
+- 📈 Business Intelligence
+- 📊 Power BI & Reporting
+- 🤖 Predictive Analytics
 
 ---
 
@@ -96,11 +94,11 @@ I enjoy working with data to identify patterns, build practical solutions, and t
 <img src="https://img.shields.io/badge/Seaborn-4C9B8A?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-* Data Cleaning & Preprocessing
-* Exploratory Data Analysis
-* Statistical Analysis
-* Feature Engineering
-* Data Visualization
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis
+- Statistical Analysis
+- Feature Engineering
+- Data Visualization
 
 ### 🤖 Machine Learning & Deep Learning
 
@@ -110,12 +108,12 @@ I enjoy working with data to identify patterns, build practical solutions, and t
 <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
 </p>
 
-* Classification & Regression
-* Feature Selection
-* Model Evaluation
-* Predictive Analytics
-* Time Series & LSTM
-* Recommendation Systems
+- Classification & Regression
+- Feature Selection
+- Model Evaluation
+- Predictive Analytics
+- Time Series & LSTM
+- Recommendation Systems
 
 ### 📈 Business Intelligence & Reporting
 
@@ -124,14 +122,14 @@ I enjoy working with data to identify patterns, build practical solutions, and t
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
 </p>
 
-* Power BI
-* DAX
-* Power Query
-* Advanced Excel
-* Pivot Tables
-* XLOOKUP / VLOOKUP
-* KPI Dashboards
-* Reporting & Business Analysis
+- Power BI
+- DAX
+- Power Query
+- Advanced Excel
+- Pivot Tables
+- XLOOKUP / VLOOKUP
+- KPI Dashboards
+- Reporting & Business Analysis
 
 ### 🔧 Frameworks, Tools & APIs
 
@@ -142,12 +140,12 @@ I enjoy working with data to identify patterns, build practical solutions, and t
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-* Jupyter Notebook
-* VS Code
-* Git & GitHub
-* REST APIs
-* Requests
-* BeautifulSoup
+- Jupyter Notebook
+- VS Code
+- Git & GitHub
+- REST APIs
+- Requests
+- BeautifulSoup
 
 ---
 
@@ -168,13 +166,9 @@ I enjoy working with data to identify patterns, build practical solutions, and t
 ## 🔄 Currently Building
 
 - 🤖 **AI-Powered Inventory Management System** — Developing a practical inventory solution with AI-driven analysis and automation.
-
 - 🥽 **VR Simulation for Technical Training** — Building an interactive VR-based simulation focused on practical technical training.
-
 - 🗄️ **Advanced SQL Analysis** — Strengthening CTEs, Window Functions, Subqueries, and business-focused SQL problem solving.
-
 - 📊 **Power BI Sales Dashboard** — Building an interactive dashboard using Power Query, DAX, KPIs, and data modeling.
-
 - ⚡ **AI for Data Analytics** — Learning practical ways to use AI for SQL, data analysis, automation, and insight generation.
 
 ---
@@ -188,12 +182,11 @@ I enjoy working with data to identify patterns, build practical solutions, and t
 An interactive sales analytics project focused on sales performance, customer behavior, product performance, and regional trends.
 
 **Highlights**
-
-* Analyzed **50,000+ sales records**
-* Created **15+ business KPIs**
-* Built interactive Power BI dashboards
-* Used SQL and Python for data preparation and analysis
-* Applied Power Query and DAX
+- Analyzed **50,000+ sales records**
+- Created **15+ business KPIs**
+- Built interactive Power BI dashboards
+- Used SQL and Python for data preparation and analysis
+- Applied Power Query and DAX
 
 📌 **GitHub repository coming soon**
 
@@ -206,12 +199,11 @@ An interactive sales analytics project focused on sales performance, customer be
 A machine learning project focused on identifying customers who are more likely to churn.
 
 **Highlights**
-
-* Performed exploratory data analysis
-* Applied data preprocessing and feature engineering
-* Compared Logistic Regression and Random Forest
-* Evaluated classification performance
-* Used SQL for customer segmentation
+- Performed exploratory data analysis
+- Applied data preprocessing and feature engineering
+- Compared Logistic Regression and Random Forest
+- Evaluated classification performance
+- Used SQL for customer segmentation
 
 🔗 [View Project](https://github.com/Maheshk3010/customer-churn-prediction)
 
@@ -224,12 +216,11 @@ A machine learning project focused on identifying customers who are more likely 
 Exploratory analysis of e-commerce sales data covering products, categories, regions, customer segments, and time-based sales patterns.
 
 **Highlights**
-
-* Performed data quality checks
-* Handled missing values and duplicate records
-* Converted date columns and created time-based features
-* Analyzed categories, regions, products, states, and customer segments
-* Created multiple sales visualizations
+- Performed data quality checks
+- Handled missing values and duplicate records
+- Converted date columns and created time-based features
+- Analyzed categories, regions, products, states, and customer segments
+- Created multiple sales visualizations
 
 🔗 [View Kaggle Notebook](https://www.kaggle.com/code/maheshskale/e-commerce-sales-analysis)
 
@@ -242,12 +233,11 @@ Exploratory analysis of e-commerce sales data covering products, categories, reg
 Exploratory analysis of movie data to understand release patterns, genres, ratings, and popularity.
 
 **Highlights**
-
-* Performed data cleaning and quality checks
-* Extracted useful movie features
-* Analyzed release-year trends
-* Explored genres and ratings
-* Identified top-rated and most-voted movies
+- Performed data cleaning and quality checks
+- Extracted useful movie features
+- Analyzed release-year trends
+- Explored genres and ratings
+- Identified top-rated and most-voted movies
 
 🔗 [View Kaggle Notebook](https://www.kaggle.com/code/maheshskale/netflix-popular-movies-data-analysis)
 
@@ -260,12 +250,11 @@ Exploratory analysis of movie data to understand release patterns, genres, ratin
 A time-series forecasting project using an LSTM neural network to explore historical stock-price patterns.
 
 **Highlights**
-
-* Prepared historical time-series data
-* Applied data scaling and sequence generation
-* Built an LSTM model using TensorFlow and Keras
-* Evaluated model predictions
-* Developed a Streamlit interface
+- Prepared historical time-series data
+- Applied data scaling and sequence generation
+- Built an LSTM model using TensorFlow and Keras
+- Evaluated model predictions
+- Developed a Streamlit interface
 
 🔗 [View Project](https://github.com/Maheshk3010/Apple_Stock_Prediction_LSTM)
 
@@ -278,11 +267,10 @@ A time-series forecasting project using an LSTM neural network to explore histor
 A recommendation system using collaborative filtering techniques to generate product recommendations.
 
 **Highlights**
-
-* Applied collaborative filtering
-* Used Truncated SVD
-* Applied similarity-based recommendation techniques
-* Built an interactive Streamlit application
+- Applied collaborative filtering
+- Used Truncated SVD
+- Applied similarity-based recommendation techniques
+- Built an interactive Streamlit application
 
 🔗 [View Project](https://github.com/Maheshk3010/Product_Recommendation_System)
 
@@ -290,24 +278,25 @@ A recommendation system using collaborative filtering techniques to generate pro
 
 ## 📚 Currently Learning
 
-* 🐍 Advanced Python
-* 🗄️ SQL & Query Optimization
-* 📊 Power BI & DAX
-* 🔗 REST APIs & Backend Development
-* 🧠 Machine Learning
-* ☁️ Deployment Fundamentals
+- 🐍 Advanced Python
+- 🗄️ SQL & Query Optimization
+- 📊 Power BI & DAX
+- ⚡ AI for Data Analytics
+- 🔗 REST APIs & Backend Development
+- 🧠 Machine Learning
+- ☁️ Deployment Fundamentals
 
 ---
 
 ## 🔗 Quick Links
 
-| Platform     | Profile                                                                       |
-| ------------ | ----------------------------------------------------------------------------- |
+| Platform | Profile |
+|---|---|
 | 🌐 Portfolio | [mahesh-kale-portfolio.vercel.app](https://mahesh-kale-portfolio.vercel.app/) |
-| 💼 LinkedIn  | [linkedin.com/in/maheshkale3010](https://www.linkedin.com/in/maheshkale3010/) |
-| 🐙 GitHub    | [github.com/Maheshk3010](https://github.com/Maheshk3010)                      |
-| 📊 Kaggle    | [kaggle.com/maheshskale](https://www.kaggle.com/maheshskale)                  |
-| 💻 LeetCode  | [leetcode.com/u/930719](https://leetcode.com/u/930719/)                       |
+| 💼 LinkedIn | [linkedin.com/in/maheshkale3010](https://www.linkedin.com/in/maheshkale3010/) |
+| 🐙 GitHub | [github.com/Maheshk3010](https://github.com/Maheshk3010) |
+| 📊 Kaggle | [kaggle.com/maheshskale](https://www.kaggle.com/maheshskale) |
+| 💻 LeetCode | [leetcode.com/u/930719](https://leetcode.com/u/930719/) |
 
 ---
 
