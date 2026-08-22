@@ -153,10 +153,29 @@ I enjoy working with data to identify patterns, build practical solutions, and t
 
 ## 🔍 What I Work On
 
-📊 Analyze and clean real-world datasets
-🧹 Build useful features and data transformations
-🤖 Develop practical machine learning solutions
-📈 Turn analysis into clear business insights
+📊 **Data Analysis** — SQL, Python, Excel, and Power BI to explore business data, identify trends, and answer analytical questions.
+
+🧹 **Data Preparation** — Data cleaning, validation, preprocessing, feature engineering, and transformation for reliable analysis.
+
+📈 **Business Intelligence** — KPI tracking, dashboard development, reporting, and data visualization using Power BI and Excel.
+
+🤖 **Machine Learning** — Building and evaluating practical classification and prediction models using Scikit-learn.
+
+💡 **Business Insights** — Translating analytical findings into clear, actionable insights that support data-driven decisions.
+
+---
+
+## 🔄 Currently Building
+
+- 🤖 **AI-Powered Inventory Management System** — Developing a practical inventory solution with AI-driven analysis and automation.
+
+- 🥽 **VR Simulation for Technical Training** — Building an interactive VR-based simulation focused on practical technical training.
+
+- 🗄️ **Advanced SQL Analysis** — Strengthening CTEs, Window Functions, Subqueries, and business-focused SQL problem solving.
+
+- 📊 **Power BI Sales Dashboard** — Building an interactive dashboard using Power Query, DAX, KPIs, and data modeling.
+
+- ⚡ **AI for Data Analytics** — Learning practical ways to use AI for SQL, data analysis, automation, and insight generation.
 
 ---
 
