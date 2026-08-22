@@ -237,11 +237,11 @@ A recommendation system using collaborative filtering techniques to generate pro
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=Maheshk3010" alt="Mahesh's GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=Maheshk3010&theme=tokyonight&show_icons=true&hide=stars,prs,issues,contribs&hide_rank=true&custom_title=GitHub%20Activity&border_radius=10" alt="Mahesh's GitHub Activity" />
 
 <br><br>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=Maheshk3010&layout=compact" alt="Top Languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Maheshk3010&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Mahesh's GitHub Activity Graph" />
 
 </div>
 ---
