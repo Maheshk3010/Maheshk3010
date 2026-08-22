@@ -1,181 +1,277 @@
-# Hi there! 👋 I'm Mahesh
+<div align="center">
 
-Welcome to my GitHub profile! I'm a passionate **Data Science professional** dedicated to transforming data into actionable insights and building intelligent ML solutions.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=900&color=36BCF7&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Mahesh+S.+Kale+%F0%9F%91%8B;Data+Analyst+%7C+Data+Scientist+%7C+Python+Developer;Turning+Data+into+Useful+Insights+%F0%9F%93%8A;Building+Practical+Python+%26+ML+Projects+%F0%9F%9A%80" alt="Typing SVG" />
 
-## 🎓 About Me
+<br>
 
-- 🎯 **B.Sc. Computer Science** (AIML & VR) – 2025 Graduate
-- 📊 **Data Science Certified** – 2026
-- 💼 Currently working as a **Data Science Intern**
-- 📈 Specialized in ML modeling, predictive analytics, and data-driven decision making
-- 🔍 Passionate about solving real-world business problems with data
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://mahesh-kale-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/maheshkale3010/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Maheshk3010)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)](https://www.kaggle.com/maheshskale)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/930719/)
 
-## 💼 Areas of Interest
-🔹Data Science
-🔹Data Analytics
-🔹Business Analytics
-🔹Python Developer
-🔹Machine Learning
-🔹Artificial Intelligence
-🔹Business Intelligence
-🔹MIS Reporting
+</div>
 
 ---
 
-## 💻 Technical Skills
+## 👨‍💻 About Me
 
-### **Core Competencies**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/ML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+I am a **B.Sc. Computer Science graduate specializing in AI, Machine Learning & VR**, with a strong interest in **data analytics, machine learning, Python development, and business intelligence**.
 
-### **Data Science & Analysis**
-- **Machine Learning**: Logistic Regression, Random Forest, Classification, Regression
-- **Data Analysis**: Pandas, NumPy, Statistical Analysis
-- **Data Visualization**: Matplotlib, Seaborn, Interactive Dashboards
-- **Feature Engineering**: Data Cleaning, Preprocessing, Feature Selection
-- **Model Evaluation**: Accuracy, Precision, Recall, ROC-AUC, F1-Score, Confusion Matrix
+I enjoy working with data to identify patterns, build practical solutions, and turn analysis into clear and useful insights.
 
-### **Libraries & Tools**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+* 🎓 **B.Sc. Computer Science (AI, ML & VR)** – 2025 Graduate
+* 📊 Completed a **Data Science Certification Program**
+* 🐍 Building skills in **Python, SQL, Data Analytics, and Machine Learning**
+* 📈 Developing practical projects in **Data Analysis, Machine Learning, and Business Intelligence**
+* 💼 Open to opportunities in **Data Analytics, Data Science, and Python Development**
 
 ---
 
-## 🏆 Featured Projects
+## 💡 Areas of Interest
 
-### 🔹 [Loan Default Prediction System](https://github.com/Maheshk3010/loan-default-prediction)
-**Building Intelligent Risk Assessment for Financial Institutions**
-
-A comprehensive ML solution to predict customer loan defaults and minimize financial risk.
-
-**Key Highlights:**
-- 🧹 **Data Preparation**: Cleaned and engineered features from loan dataset
-- 🤖 **Model Development**: Logistic Regression & Random Forest classifiers
-- 📊 **Performance Metrics**: Accuracy, Precision, Recall & ROC-AUC evaluation
-- 💡 **Business Impact**: Enables proactive risk management in lending decisions
-- 📈 **Results**: Achieved high predictive accuracy for early default detection
-
-**Technologies Used**: Python, Pandas, Scikit-learn, Matplotlib
+* 📊 Data Analytics
+* 🧠 Data Science & Machine Learning
+* 🐍 Python Development
+* 🗄️ SQL & Database Analysis
+* 📈 Business Intelligence
+* 📊 Power BI & Reporting
+* 🤖 Predictive Analytics
 
 ---
 
-### 🔹 [Sales Data Analysis with SQL & Python](https://github.com/Maheshk3010/sales-data-analysis)
-**Uncovering Retail Insights Through Advanced Data Analysis**
+## 🛠️ Technical Skills
 
-End-to-end retail sales analysis combining SQL expertise with Python visualization.
+### 🐍 Programming & Databases
 
-**Key Highlights:**
-- 🔍 **Advanced SQL**: JOINs, GROUP BY, Subqueries for complex queries
-- 📉 **Trend Analysis**: Identified seasonal patterns and revenue drivers
-- 🏆 **Product Analytics**: Analyzed top-performing products and categories
-- 📊 **Visual Storytelling**: Created compelling visualizations for stakeholder insights
-- 💼 **Business Insights**: Actionable recommendations for revenue optimization
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
-**Technologies Used**: SQL, Python, Pandas, Seaborn, Matplotlib
+### 📊 Data Analysis & Visualization
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
+<img src="https://img.shields.io/badge/Seaborn-4C9B8A?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+* Data Cleaning & Preprocessing
+* Exploratory Data Analysis
+* Statistical Analysis
+* Feature Engineering
+* Data Visualization
+
+### 🤖 Machine Learning & Deep Learning
+
+<p>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+</p>
+
+* Classification & Regression
+* Feature Selection
+* Model Evaluation
+* Predictive Analytics
+* Time Series & LSTM
+* Recommendation Systems
+
+### 📈 Business Intelligence & Reporting
+
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+</p>
+
+* Power BI
+* DAX
+* Power Query
+* Advanced Excel
+* Pivot Tables
+* XLOOKUP / VLOOKUP
+* KPI Dashboards
+* Reporting & Business Analysis
+
+### 🔧 Frameworks, Tools & APIs
+
+<p>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+* Jupyter Notebook
+* VS Code
+* Git & GitHub
+* REST APIs
+* Requests
+* BeautifulSoup
 
 ---
 
-### 🔹 [Customer Churn Prediction Model](https://github.com/Maheshk3010/customer-churn-prediction)
-**Predicting & Preventing Customer Attrition**
+## 🚀 Featured Projects
 
-Advanced classification model to identify at-risk customers and drive retention strategies.
+### 📊 Sales Performance Analytics Dashboard
 
-**Key Highlights:**
-- 🎯 **Classification Models**: Logistic Regression vs. Random Forest comparison
-- 🔑 **Feature Importance**: Analyzed key drivers of customer churn
-- 📊 **Model Evaluation**: Confusion Matrix, F1-Score, and Precision-Recall analysis
-- 💡 **Business Use Case**: Strategic customer retention and lifetime value optimization
-- 📈 **Actionable Output**: Identified high-risk customer segments
+**Power BI | SQL | Python | Excel**
 
-**Technologies Used**: Python, Scikit-learn, Pandas, NumPy, Matplotlib
+An interactive sales analytics project focused on sales performance, customer behavior, product performance, and regional trends.
 
+**Highlights**
 
-### 🔹 [Apple Stock Price Prediction using LSTM](https://github.com/Maheshk3010/Apple_Stock_Prediction_LSTM)
+* Analyzed **50,000+ sales records**
+* Created **15+ business KPIs**
+* Built interactive Power BI dashboards
+* Used SQL and Python for data preparation and analysis
+* Applied Power Query and DAX
 
-Deep Learning based stock forecasting application using TensorFlow, Keras, and Streamlit.
+📌 **GitHub repository coming soon**
 
-🔗 GitHub: https://github.com/Maheshk3010/Apple_Stock_Prediction_LSTM
+---
 
-**Key Highlights:**
-- 📈 Time Series Forecasting: Developed an LSTM-based Deep Learning model for stock price prediction.
-- 🧹 Data Preprocessing: Applied feature scaling, sequence generation, and historical data preparation.
-- 🧠 Deep Learning: Implemented LSTM Neural Networks using TensorFlow and Keras.
-- 📊 Interactive Dashboard: Built a Streamlit application for visualization and future price forecasting.
-- 🚀 Business Value: Demonstrates predictive analytics capabilities for financial market analysis.
+### 🧠 Customer Churn Prediction
 
-Technologies Used: Python, TensorFlow, Keras, Pandas, NumPy, Streamlit
+**Python | Pandas | Scikit-learn | SQL**
 
-### 🔹 [Product Recommendation System](https://github.com/Maheshk3010/Product_Recommendation_System)
+A machine learning project focused on identifying customers who are more likely to churn.
 
-Recommendation engine using Collaborative Filtering, Truncated SVD, and Cosine Similarity.
+**Highlights**
 
-🔗 GitHub: https://github.com/Maheshk3010/Product_Recommendation_System
+* Performed exploratory data analysis
+* Applied data preprocessing and feature engineering
+* Compared Logistic Regression and Random Forest
+* Evaluated classification performance
+* Used SQL for customer segmentation
 
-**Key Highlights:**
-- 🎯 Personalized Recommendations: Generated product suggestions based on customer behavior patterns.
-- 🤖 Recommendation Engine: Implemented Collaborative Filtering, Truncated SVD, and Cosine Similarity techniques.
-- 📊 Customer Segmentation: Identified similar users and products for improved recommendation accuracy.
-- 💻 Interactive Application: Developed a Streamlit-based recommendation interface.
-- 📈 Business Impact: Enhances customer engagement and supports data-driven product discovery.
+🔗 [View Project](https://github.com/Maheshk3010/customer-churn-prediction)
 
-Technologies Used: Python, Pandas, NumPy, Scikit-Learn, Streamlit
+---
 
+### 🛒 E-Commerce Sales Analysis
+
+**Python | Pandas | Matplotlib | Kaggle**
+
+Exploratory analysis of e-commerce sales data covering products, categories, regions, customer segments, and time-based sales patterns.
+
+**Highlights**
+
+* Performed data quality checks
+* Handled missing values and duplicate records
+* Converted date columns and created time-based features
+* Analyzed categories, regions, products, states, and customer segments
+* Created multiple sales visualizations
+
+🔗 [View Kaggle Notebook](https://www.kaggle.com/code/maheshskale/e-commerce-sales-analysis)
+
+---
+
+### 🎬 Netflix Popular Movies Data Analysis
+
+**Python | Pandas | Matplotlib | Kaggle**
+
+Exploratory analysis of movie data to understand release patterns, genres, ratings, and popularity.
+
+**Highlights**
+
+* Performed data cleaning and quality checks
+* Extracted useful movie features
+* Analyzed release-year trends
+* Explored genres and ratings
+* Identified top-rated and most-voted movies
+
+🔗 [View Kaggle Notebook](https://www.kaggle.com/code/maheshskale/netflix-popular-movies-data-analysis)
+
+---
+
+### 📈 Apple Stock Price Prediction using LSTM
+
+**Python | TensorFlow | Keras | Pandas | Streamlit**
+
+A time-series forecasting project using an LSTM neural network to explore historical stock-price patterns.
+
+**Highlights**
+
+* Prepared historical time-series data
+* Applied data scaling and sequence generation
+* Built an LSTM model using TensorFlow and Keras
+* Evaluated model predictions
+* Developed a Streamlit interface
+
+🔗 [View Project](https://github.com/Maheshk3010/Apple_Stock_Prediction_LSTM)
+
+---
+
+### 🛍️ Product Recommendation System
+
+**Python | Pandas | Scikit-learn | Streamlit**
+
+A recommendation system using collaborative filtering techniques to generate product recommendations.
+
+**Highlights**
+
+* Applied collaborative filtering
+* Used Truncated SVD
+* Applied similarity-based recommendation techniques
+* Built an interactive Streamlit application
+
+🔗 [View Project](https://github.com/Maheshk3010/Product_Recommendation_System)
+
+---
+
+## 📚 Currently Learning
+
+* 🐍 Advanced Python
+* 🗄️ SQL & Query Optimization
+* 📊 Power BI & DAX
+* 🔗 REST APIs & Backend Development
+* 🧠 Machine Learning
+* ☁️ Deployment Fundamentals
 
 ---
 
 ## 📊 GitHub Stats
 
-![Mahesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Maheshk3010&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Maheshk3010&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Maheshk3010&show_icons=true&theme=tokyonight&hide_border=true" alt="Mahesh's GitHub Stats" />
 
----
+<br><br>
 
-## 🤝 Connect With Me
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maheshk3010&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-Let's collaborate and create data-driven solutions together!
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheshk3010)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maheshkale3010)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+</div>
 
 ---
 
-## 📚 What I'm Currently Learning
-  🐍 Advanced Python Development
-  🔗 REST APIs & Backend Development
-  🧠 Machine Learning & Deep Learning
-  📊 Data Analytics & Business Intelligence
-  ☁️ Cloud & Deployment Fundamentals
-  📈 Power BI
-  🗄️ SQL Optimization
+## 🔗 Quick Links
+
+| Platform     | Profile                                                                       |
+| ------------ | ----------------------------------------------------------------------------- |
+| 🌐 Portfolio | [mahesh-kale-portfolio.vercel.app](https://mahesh-kale-portfolio.vercel.app/) |
+| 💼 LinkedIn  | [linkedin.com/in/maheshkale3010](https://www.linkedin.com/in/maheshkale3010/) |
+| 🐙 GitHub    | [github.com/Maheshk3010](https://github.com/Maheshk3010)                      |
+| 📊 Kaggle    | [kaggle.com/maheshskale](https://www.kaggle.com/maheshskale)                  |
+| 💻 LeetCode  | [leetcode.com/u/930719](https://leetcode.com/u/930719/)                       |
 
 ---
 
-## 💡 My Approach to Data Science
+## 🎯 Career Focus
 
-1. **Understanding** - Deep dive into business problems and data context
-2. **Exploration** - Analyze patterns, distributions, and relationships
-3. **Engineering** - Create meaningful features from raw data
-4. **Modeling** - Develop and compare multiple ML models
-5. **Evaluation** - Rigorous testing and validation
-6. **Deployment** - Translate insights into actionable solutions
+Currently focused on building practical projects and strengthening my skills for opportunities in:
 
----
-
-<p align="center">
-  <i>"Data tells stories. I help uncover and share them."</i>
-  <br><br>
-  <strong>Open to collaborations, internships, and exciting data science projects! 🚀</strong>
-</p>
+**Data Analytics • Data Science • Python Development • Business Intelligence**
 
 ---
 
 <div align="center">
-  
-  ⭐ **If you find my projects useful, please consider giving them a star!**
-  
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6A5ACD&height=110&section=footer" alt="Footer" />
+
+### ⭐ Building projects. Learning consistently. Improving every day.
+
 </div>
