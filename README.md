@@ -10,6 +10,10 @@
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)](https://www.kaggle.com/maheshskale)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/930719/)
 
+<p>
+  Turning data into insights, models, and practical solutions.
+</p>
+
 </div>
 
 ---
@@ -21,10 +25,43 @@ I am a **B.Sc. Computer Science graduate specializing in AI, Machine Learning & 
 I enjoy working with data to identify patterns, build practical solutions, and turn analysis into clear and useful insights.
 
 * 🎓 **B.Sc. Computer Science (AI, ML & VR)** – 2025 Graduate
-* 📊 Completed a **Data Science Certification Program**
 * 🐍 Building skills in **Python, SQL, Data Analytics, and Machine Learning**
 * 📈 Developing practical projects in **Data Analysis, Machine Learning, and Business Intelligence**
 * 💼 Open to opportunities in **Data Analytics, Data Science, and Python Development**
+
+---
+
+## 💼 Experience
+
+### Data Analyst Intern — Sysslan IT Solutions
+
+**May 2026 – Jun 2026 | Remote**
+
+* Analyzed and processed structured datasets using SQL, Python, Excel, and Power BI.
+* Performed data cleaning, validation, exploratory data analysis, and reporting.
+* Built and maintained interactive dashboards and reports to track KPIs and performance trends.
+* Used data visualization techniques to communicate insights and identify patterns in business data.
+
+### Data Scientist Intern — ExcelR
+
+**Jul 2025 – Mar 2026 | Pune, Maharashtra**
+
+* Extracted, cleaned, and validated structured datasets using SQL, Python (Pandas, NumPy), and Excel.
+* Performed exploratory data analysis to identify trends, patterns, and business insights.
+* Applied data preprocessing and feature engineering techniques for machine learning workflows.
+* Built and evaluated machine learning models using Scikit-learn, including Logistic Regression and Random Forest.
+* Created data visualizations using Matplotlib and Seaborn.
+* Worked on end-to-end data analytics and machine learning projects, from preprocessing and analysis to model evaluation and insight generation.
+
+---
+
+## 📜 Certifications
+
+* 🗄️ **Oracle SQL Foundations** — 2026
+* 📊 **Microsoft Data Fundamentals** — 2026
+* 🧠 **ExcelR Data Science Program** — 2026
+* 🏢 **IBM Enterprise Data Science** — 2025
+* 🤖 **Infosys Machine Learning** — 2025
 
 ---
 
@@ -111,6 +148,15 @@ I enjoy working with data to identify patterns, build practical solutions, and t
 * REST APIs
 * Requests
 * BeautifulSoup
+
+---
+
+## 🔍 What I Work On
+
+📊 Analyze and clean real-world datasets
+🧹 Build useful features and data transformations
+🤖 Develop practical machine learning solutions
+📈 Turn analysis into clear business insights
 
 ---
 
@@ -232,18 +278,6 @@ A recommendation system using collaborative filtering techniques to generate pro
 * 🧠 Machine Learning
 * ☁️ Deployment Fundamentals
 
----
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=Maheshk3010&theme=tokyonight&show_icons=true&hide=stars,prs,issues,contribs&hide_rank=true&custom_title=GitHub%20Activity&border_radius=10" alt="Mahesh's GitHub Activity" />
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Maheshk3010&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Mahesh's GitHub Activity Graph" />
-
-</div>
 ---
 
 ## 🔗 Quick Links
