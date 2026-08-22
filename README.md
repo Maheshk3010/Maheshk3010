@@ -245,7 +245,6 @@ A recommendation system using collaborative filtering techniques to generate pro
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maheshk3010&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
-
 ---
 
 ## 🔗 Quick Links
