@@ -179,4 +179,4 @@ Monthly MIS for a fictional 5-branch fulfilment business (synthetic data): clean
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/maheshkale3010/) · [Portfolio](https://mahesh-kale-portfolio.vercel.app/)
 
-</div>
+</div> 
