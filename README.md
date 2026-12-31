@@ -32,16 +32,13 @@ Open to: **Data Analyst, MIS Analyst, Business/BI Analyst** roles.
 
 ## Experience
 
-### Data Analyst Intern, Sysslan IT Solutions
+### Business Analytics Intern (Virtual), Sysslan IT Solutions
 **May 2026 – Jun 2026 | Remote**
 
-- Analyzed and processed structured datasets using SQL, Python, Excel and Power BI.
+- Checked a retail sales dataset for missing, duplicate and inconsistent values.
+- Prepared a reporting-ready table and analysed sales by category and store.
+- Built a Power BI dashboard with KPI cards, comparisons and filters.
 
-- Performed data cleaning, validation, exploratory analysis and reporting.
-
-- Built and maintained dashboards and reports to track KPIs and performance trends.
-
-- Used visualizations to communicate findings and spot patterns in business data.
 
 ### Data Scientist Intern, ExcelR
 **Jul 2025 – Mar 2026 | Pune, Maharashtra**
