@@ -44,13 +44,9 @@ Open to: **Data Analyst, MIS Analyst, Business/BI Analyst** roles.
 **Jul 2025 – Mar 2026 | Pune, Maharashtra**
 
 - Extracted, cleaned and validated structured datasets using SQL, Python (pandas, NumPy) and Excel.
-
 - Performed exploratory analysis to find trends, patterns and business insights.
-
 - Applied preprocessing and feature engineering for machine learning workflows.
-
 - Built and evaluated models with scikit-learn, including Logistic Regression and Random Forest.
-
 - Created visualizations with Matplotlib and Seaborn.
 
 ---
