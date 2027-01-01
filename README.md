@@ -40,14 +40,12 @@ Open to: **Data Analyst, MIS Analyst, Business/BI Analyst** roles.
 - Built a Power BI dashboard with KPI cards, comparisons and filters.
 
 
-### Data Scientist Intern, ExcelR
-**Jul 2025 – Mar 2026 | Pune, Maharashtra**
+Data Scientist Intern | ExcelR | Sep 2025 – Feb 2026 | Pune
 
-- Extracted, cleaned and validated structured datasets using SQL, Python (pandas, NumPy) and Excel.
-- Performed exploratory analysis to find trends, patterns and business insights.
-- Applied preprocessing and feature engineering for machine learning workflows.
-- Built and evaluated models with scikit-learn, including Logistic Regression and Random Forest.
-- Created visualizations with Matplotlib and Seaborn.
+• Cleaned and explored structured datasets with Python (Pandas, NumPy) and Seaborn to identify patterns and data quality issues.
+• Wrote SQL queries using joins and aggregations to answer business questions.
+• Built Power BI visuals to present findings.
+• Built and evaluated classification models in scikit-learn, including customer churn.
 
 ---
 
